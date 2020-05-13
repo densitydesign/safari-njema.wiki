@@ -1,7 +1,8 @@
 [[Home]] | [[Mission]] | [[Team]] | [[Data]]
 
 ==Diagramma==
-Immagine diagramma
+
+[[https://github.com/densitydesign/safari-njema/blob/master/readme_images/Modello-di-domanda-e-offerta.png?raw=true]]
 
 ==Descrizione==
 
