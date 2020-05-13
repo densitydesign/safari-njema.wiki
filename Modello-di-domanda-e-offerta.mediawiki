@@ -1,5 +1,18 @@
-[[Diagramma]]
+[[Home]] | [[Mission]] | [[Team]] | [[Data]]
+
+==Diagramma==
+Immagine diagramma
 
 ==Descrizione==
 
 ==Metadati==
+===Lista dati utilizzati===
+* Dato 1 [[link]]
+* Dato 2 [[link]]
+===Partner===
+* Partner 1
+* Partner 2
+
+===Autori===
+* Autore 1
+* Autore 2
