@@ -1,19 +1,22 @@
 [[Home]] | [[Mission]] | [[Team]] | [[Data]]
 
-==Diagramma==
+## Diagramma
 
-[[https://github.com/densitydesign/safari-njema/blob/master/readme_images/Modello-di-domanda-e-offerta.png?raw=true]]
+[[https://github.com/densitydesign/safari-njema/blob/master/readme_images/Modello-di-domanda-e-offerta.png]]
 
-==Descrizione==
 
-==Metadati==
-===Lista dati utilizzati===
+## Descrizione
+
+## Metadati
+
+### Lista dati utilizzati
 * Dato 1 [[link]]
 * Dato 2 [[link]]
-===Partner===
+
+### Partner
 * Partner 1
 * Partner 2
 
-===Autori===
+### Autori
 * Autore 1
 * Autore 2
