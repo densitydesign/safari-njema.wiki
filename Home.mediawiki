@@ -1,0 +1,36 @@
+=Home=
+
+==Introduzione==
+
+==Obiettivi==
+
+* Studiare il fenomeno della mobilità informale
+* Costruire un modello di analisi che integri GPS data
+* Offrire elementi/cognizioni per innovare il policy making  
+* Elaborare indicatori di performance
+* Sperimentare visualizzazioni innovative
+
+==Outputs==
+
+===Modelli data driven===
+
+* [[Modello di domanda e offerta]]
+* [[Modello di equità di accesso e mobilità]]
+* [[Modello dei tempi della mobilità]]
+
+===Politiche===
+
+* [[Ipotesi di interventi infrastrutturali]]
+
+* [[Ipotesi di interventi organizzativi]]
+
+===Governance===
+
+* [[Indicatori di performance]]
+* [[Accordi per l’accesso ai dati]]
+* [[Corso con attori locali]]
+
+===Rappresentazioni===
+
+* [[Geografiche]]
+* [[Concettuali]]
