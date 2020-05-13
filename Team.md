@@ -1,3 +1,5 @@
+[[Home]] | [[Mission]] | [[Team]] | [[Data]]
+
 ## Partners
 * Partner 1
 * Partner 2
