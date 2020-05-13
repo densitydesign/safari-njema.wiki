@@ -1,3 +1,5 @@
+[[Home]] | [[Mission]] | [[Team]] | [[Data]]
+
 The project, being interdisciplinary, can count on different methodological challenges. In so far, it proposes the experimental use of innovative technologies and methods in the fields of Mathematics, Urban Studies, and Management, Service Design in order to develop highly complex and integrated solutions to the problems identified so far. In detail it aims at testing:
 
 * the experimental use of data grabbing in producing automatic mobility maps able to describe complex mobility patterns in contemporary cities.
